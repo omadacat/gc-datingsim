@@ -31,9 +31,19 @@ The precise terms and conditions for copying, distribution and modification foll
    4.1. This License is designed to foster a collaborative environment. All contributions, modifications, and derivative works should be made with the intention of promoting shared knowledge.  
    4.2. You are encouraged to contribute improvements and modifications back to the community and ensure they are made available under the same License terms.
 
-5. Acknowledgement:
-   5.1. Users are encouraged to acknowledge the original authors and the Omada Commons License in any derived works or distributions.
-   5.2. When forking or modifying the software, it is encouraged to include an acknowledgement of the original authors. The suggested format for this acknowledgement is: "This project is based on <Software Name> by <Name>, licensed under the Omada Commons License."
+5. Disclaimer of Warranty.
+THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY APPLICABLE LAW. EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT HOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM “AS IS” WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM IS WITH YOU. SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
 
-6. Enforcement and Compliance:
-   6.1. Any violation of the terms of this License will result in the immediate termination of the rights granted under this License. You must cease all use and distribution of the software if you violate these terms.  
+6. Limitation of Liability.
+IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING WILL ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MODIFIES AND/OR CONVEYS THE PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY GENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE USE OR INABILITY TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO LOSS OF DATA OR DATA BEING RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD PARTIES OR A FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS), EVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+7. Interpretation of Sections 5 and 6.
+
+If the disclaimer of warranty and limitation of liability provided above cannot be given local legal effect according to their terms, reviewing courts shall apply local law that most closely approximates an absolute waiver of all civil liability in connection with the Program.
+
+8. Acknowledgement:
+   8.1. Users are encouraged to acknowledge the original authors and the Omada Commons License in any derived works or distributions.
+   7.2. When forking or modifying the software, it is encouraged to include an acknowledgement of the original authors. The suggested format for this acknowledgement is: "This project is based on <Software Name> by <Name>, licensed under the Omada Commons License."
+
+9. Enforcement and Compliance:
+   9.1. Any violation of the terms of this License will result in the immediate termination of the rights granted under this License. You must cease all use and distribution of the software if you violate these terms.  
