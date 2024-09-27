@@ -1,6 +1,6 @@
 # gc-datingsim
 
-A dating simulator... For my friends! 
+A dating simulator... For my friends!
 
 ### license
 
